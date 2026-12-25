@@ -1,6 +1,6 @@
 # Hi, I'm Yan David 👋
 
-Software engineer in Mexico City with 6+ years of experience in web and mobile. I take products from architecture to production with Angular, Ionic, React and NestJS.
+Software engineer in Mexico City with 6+ years of experience in web and mobile. I take products from architecture to production with Angular, Ionic, React and NestJS, and I build with Claude Code every day.
 
 ## What I'm working on
 
@@ -9,6 +9,15 @@ Software engineer in Mexico City with 6+ years of experience in web and mobile. 
 - **Ideal Protein:** features for web, iOS and Android apps, as a contractor. Angular, Ionic, NgRx.
 
 The code for these products is private. The public repositories here are smaller projects and experiments.
+
+## Claude Code in my daily work
+
+Claude Code is my main development tool. I use it to plan solutions, write, debug, review and refactor code, test and document. Projects that could take months now take weeks. I review the code before it ships.
+
+- My own MCP servers.
+- Skills that summarize tickets and run a first pass of Playwright tests.
+- Connections to GitHub, Linear, Figma, Firebase and Slack, with access matched to each platform's risk.
+- An Ionic and Capacitor proof of concept that turns a web-only Angular project into a hybrid mobile app.
 
 ## Public projects
 
@@ -20,7 +29,7 @@ The code for these products is private. The public repositories here are smaller
 
 - **Frontend and mobile:** Angular, Ionic, Capacitor, NgRx, RxJS, React, TypeScript, Tailwind CSS
 - **Backend and data:** NestJS, Node.js, Prisma, PostgreSQL, Supabase, Firestore
-- **AI-assisted development:** Claude Code, custom skills, MCP, Playwright
+- **AI-assisted development:** Claude Code (main tool), custom skills, own MCP servers, GitHub Copilot, Gemini, ChatGPT
 
 ## Contact
 
